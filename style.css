@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+}
+
+.logo {
+    width: 120px;
+}
+
+.signin {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.banner {
+    height: 100vh;
+    background: url('https://assets.nflxext.com/ffe/siteui/vlv3/9f10f4d1.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+}
+
+.content h1 {
+    font-size: 3rem;
+}
+
+.content h2 {
+    margin: 10px 0;
+}
+
+.content input {
+    padding: 10px;
+    width: 300px;
+    margin-top: 10px;
+}
+
+.get-started {
+    padding: 10px 20px;
+    background: red;
+    border: none;
+    color: white;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.row {
+    margin: 20px;
+}
+
+.row-posters {
+    display: flex;
+    gap: 10px;
+}
+
+.row-posters img {
+    width: 200px;
+    transition: transform 0.3s;
+}
+
+.row-posters img:hover {
+    transform: scale(1.1);
+}
